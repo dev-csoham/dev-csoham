@@ -10,21 +10,23 @@
 
 ---
 
-### 🧠 about me
+### about me
 
 ```python
 soham = {
+
     "role"      : "AI Engineer in Making + Fullstack Dev",
     "learning"  : ["LLMs", "RAG pipelines", "AI agents"],
     "building"  : "tools that are actually useful",
     "available" : ["freelance", "collabs", "open source"],
     "fun_fact"  : "I also make videos about what I build 🎬",
+
 }
 ```
 
 ---
 
-### 🛠️ tech i'm working with
+### tech i'm working with
 
 <div align="center">
 
